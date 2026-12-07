@@ -1,0 +1,48 @@
+# ===== C / C++ 编译产物 =====
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.lib
+*.so
+*.dll
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.gch
+*.ipch
+*.iobj
+*.ipdb
+
+# ===== 构建目录 =====
+build/
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# ===== Visual Studio =====
+.vs/
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.vcxproj.user
+*.suo
+*.sdf
+ipch/
+
+# ===== 其他 =====
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
